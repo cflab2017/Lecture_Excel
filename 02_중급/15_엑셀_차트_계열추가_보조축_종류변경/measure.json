@@ -1,0 +1,2270 @@
+{
+ "run": "2026-12-09T09:02:05",
+ "notice": "※ 컴활 2급 실기 출제기준에 맞춰 새로 만든 실전 연습 문제입니다. 이름 · 숫자는 모두 가상입니다.",
+ "how": "코드로 실행(ChartObjects.Add · SetSourceData · NewSeries · ChartType · AxisGroup · Axes · PlotBy · PlotVisibleOnly) — 리본 · 대화 상자를 눌러 한 것이 아님",
+ "problems": {
+  "q43": {
+   "text": "[A2:D6] 영역을 이용하여 '묶은 세로 막대형' 차트를 만들고, 차트 제목을 '지점별 분기 매출'로 입력한 뒤 [I2:Q20] 영역에 위치시키시오.",
+   "chart": {
+    "type": 51,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-43'!$B$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-43'!$C$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-43'!$D$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 400.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     483.8,
+     232.2
+    ]
+   },
+   "place": [
+    "$I$2",
+    "$R$21"
+   ]
+  },
+  "q44": {
+   "text": "차트를 지시사항에 따라 수정하시오. ① '4분기' 계열을 추가하시오. ② '달성률' 계열을 추가하고, 차트 종류를 '표식이 있는 꺾은선형'으로 변경한 뒤 보조 축으로 지정하시오. ③ 기본 세로 (값) 축의 최소값은 0, 최대값은 450, 주 단위는 150으로 지정하시오. ④ 차트 제목은 '지점별 분기 매출과 달성률'로 입력하고, 범례는 '아래쪽'에 표시하시오. ⑤ '4분기' 계열에만 데이터 레이블 '값'을 표시하시오.",
+   "chart": {
+    "type": -4111,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출과 달성률",
+    "legend": -4107,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "4분기",
+      "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       410.0,
+       251.0,
+       188.0,
+       142.0
+      ],
+      "labels": true,
+      "label_text": [
+       "410",
+       "251",
+       "188",
+       "142"
+      ]
+     },
+     {
+      "name": "달성률",
+      "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+      "type": 65,
+      "axis": 2,
+      "values": [
+       1.0392857142857144,
+       0.9944444444444445,
+       0.9642857142857143,
+       1.001923076923077
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 150.0,
+     "min_auto": false,
+     "max_auto": false,
+     "format": "#,##0"
+    },
+    "axis2": {
+     "min": 0.9200000000000002,
+     "max": 1.0600000000000003,
+     "major": 0.020000000000000004,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "0.0%"
+    },
+    "plot_inside": [
+     26.9,
+     47.2,
+     496.6,
+     208.1
+    ]
+   },
+   "rate_points": [
+    [
+     89.0,
+     78.0,
+     89.0,
+     78.0
+    ],
+    [
+     213.2,
+     144.7,
+     213.2,
+     144.7
+    ],
+    [
+     337.3,
+     189.5,
+     337.3,
+     189.5
+    ],
+    [
+     461.5,
+     133.6,
+     461.5,
+     133.6
+    ]
+   ],
+   "q4_points": [
+    [
+     111.6,
+     65.7,
+     134.2,
+     255.4
+    ],
+    [
+     235.7,
+     139.3,
+     258.3,
+     255.4
+    ],
+    [
+     359.9,
+     168.4,
+     382.5,
+     255.4
+    ],
+    [
+     484.0,
+     189.7,
+     506.6,
+     255.4
+    ]
+   ]
+  },
+  "q45": {
+   "text": "차트를 지시사항에 따라 수정하시오. ① '1분기' 계열을 삭제하시오. ② 행/열을 전환하여 가로 (항목) 축에 분기가, 범례에 지점이 표시되도록 하시오. ③ 차트 종류를 '누적 세로 막대형'으로 변경하시오. ④ 숨겨진 6행(광주)의 데이터도 차트에 표시되도록 하시오.",
+   "steps": {
+    "1_delete": {
+     "type": 51,
+     "plot_by": 2,
+     "visible_only": true,
+     "title": "지점별 분기 매출",
+     "legend": -4152,
+     "series": [
+      {
+       "name": "2분기",
+       "formula": "=SERIES('차트작업-45'!$C$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$C$3:$C$6,1)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        345.0,
+        198.0,
+        172.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "3분기",
+       "formula": "=SERIES('차트작업-45'!$D$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$D$3:$D$6,2)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        380.0,
+        236.0,
+        165.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "4분기",
+       "formula": "=SERIES('차트작업-45'!$E$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$E$3:$E$6,3)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        410.0,
+        251.0,
+        188.0
+       ],
+       "labels": false
+      }
+     ],
+     "categories": [
+      "서울",
+      "부산",
+      "대구"
+     ],
+     "axis1": {
+      "min": 0.0,
+      "max": 450.0,
+      "major": 50.0,
+      "min_auto": true,
+      "max_auto": true,
+      "format": "#,##0"
+     },
+     "axis2": null,
+     "plot_inside": [
+      26.9,
+      47.2,
+      483.8,
+      215.7
+     ]
+    },
+    "2_switch": {
+     "type": 51,
+     "plot_by": 1,
+     "visible_only": true,
+     "title": "지점별 분기 매출",
+     "legend": -4152,
+     "series": [
+      {
+       "name": "서울",
+       "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        345.0,
+        380.0,
+        410.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "부산",
+       "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        198.0,
+        236.0,
+        251.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "대구",
+       "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+       "type": 51,
+       "axis": 1,
+       "values": [
+        172.0,
+        165.0,
+        188.0
+       ],
+       "labels": false
+      }
+     ],
+     "categories": [
+      "2분기",
+      "3분기",
+      "4분기"
+     ],
+     "axis1": {
+      "min": 0.0,
+      "max": 450.0,
+      "major": 50.0,
+      "min_auto": true,
+      "max_auto": true,
+      "format": "#,##0"
+     },
+     "axis2": null,
+     "plot_inside": [
+      26.9,
+      47.2,
+      488.8,
+      215.7
+     ]
+    },
+    "3_stack": {
+     "type": 52,
+     "plot_by": 1,
+     "visible_only": true,
+     "title": "지점별 분기 매출",
+     "legend": -4152,
+     "series": [
+      {
+       "name": "서울",
+       "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        345.0,
+        380.0,
+        410.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "부산",
+       "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        198.0,
+        236.0,
+        251.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "대구",
+       "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        172.0,
+        165.0,
+        188.0
+       ],
+       "labels": false
+      }
+     ],
+     "categories": [
+      "2분기",
+      "3분기",
+      "4분기"
+     ],
+     "axis1": {
+      "min": 0.0,
+      "max": 900.0,
+      "major": 100.0,
+      "min_auto": true,
+      "max_auto": true,
+      "format": "#,##0"
+     },
+     "axis2": null,
+     "plot_inside": [
+      26.9,
+      47.2,
+      488.8,
+      215.7
+     ]
+    },
+    "4_show_hidden": {
+     "type": 52,
+     "plot_by": 1,
+     "visible_only": false,
+     "title": "지점별 분기 매출",
+     "legend": -4152,
+     "series": [
+      {
+       "name": "서울",
+       "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        345.0,
+        380.0,
+        410.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "부산",
+       "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        198.0,
+        236.0,
+        251.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "대구",
+       "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        172.0,
+        165.0,
+        188.0
+       ],
+       "labels": false
+      },
+      {
+       "name": "광주",
+       "formula": "=SERIES('차트작업-45'!$A$6,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$6:$E$6,4)",
+       "type": 52,
+       "axis": 1,
+       "values": [
+        131.0,
+        128.0,
+        142.0
+       ],
+       "labels": false
+      }
+     ],
+     "categories": [
+      "2분기",
+      "3분기",
+      "4분기"
+     ],
+     "axis1": {
+      "min": 0.0,
+      "max": 1200.0,
+      "major": 200.0,
+      "min_auto": true,
+      "max_auto": true,
+      "format": "#,##0"
+     },
+     "axis2": null,
+     "plot_inside": [
+      34.6,
+      47.2,
+      481.1,
+      215.7
+     ]
+    }
+   },
+   "row6_hidden": true
+  }
+ },
+ "traps": {
+  "q43_total": {
+   "why": "합계 줄(7행)까지 골라 차트를 만듦",
+   "chart": {
+    "type": 51,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-43'!$B$2,'차트작업-43'!$A$3:$A$7,'차트작업-43'!$B$3:$B$7,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0,
+       800.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-43'!$C$2,'차트작업-43'!$A$3:$A$7,'차트작업-43'!$C$3:$C$7,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0,
+       846.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-43'!$D$2,'차트작업-43'!$A$3:$A$7,'차트작업-43'!$D$3:$D$7,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0,
+       909.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주",
+     "합계"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 1000.0,
+     "major": 100.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     34.6,
+     47.2,
+     476.1,
+     232.2
+    ]
+   },
+   "shot": {
+    "file": "mid-15-trap-total.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      573,
+      119,
+      615,
+      383
+     ],
+     [
+      602,
+      105,
+      644,
+      383
+     ],
+     [
+      630,
+      85,
+      672,
+      383
+     ],
+     [
+      1,
+      59,
+      51,
+      379
+     ]
+    ]
+   }
+  },
+  "q43_nohead": {
+   "why": "머리글(2행 · A열) 빼고 B3:D6 만 골라 차트를 만듦",
+   "chart": {
+    "type": 51,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": null,
+    "legend": -4152,
+    "series": [
+     {
+      "name": "계열1",
+      "formula": "=SERIES(,,'차트작업-43'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "계열2",
+      "formula": "=SERIES(,,'차트작업-43'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "계열3",
+      "formula": "=SERIES(,,'차트작업-43'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     1.0,
+     2.0,
+     3.0,
+     4.0
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 400.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     7.1,
+     483.8,
+     277.4
+    ]
+   },
+   "shot": {
+    "file": "mid-15-trap-nohead.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      698,
+      165,
+      762,
+      246
+     ],
+     [
+      32,
+      379,
+      691,
+      414
+     ]
+    ]
+   }
+  },
+  "q43_bar": {
+   "why": "같은 범위로 '묶은 가로 막대형' — 지점 순서",
+   "chart": {
+    "type": 57,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-43'!$B$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$B$3:$B$6,1)",
+      "type": 57,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-43'!$C$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$C$3:$C$6,2)",
+      "type": 57,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-43'!$D$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$D$3:$D$6,3)",
+      "type": 57,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 400.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     31.7,
+     47.1,
+     471.4,
+     237.4
+    ]
+   },
+   "seoul_top": 261.5,
+   "gwangju_top": 83.4,
+   "shot": {
+    "file": "mid-15-trap-bar-order.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      1,
+      59,
+      47,
+      386
+     ]
+    ]
+   },
+   "reversed": {
+    "seoul_top": 71.0,
+    "gwangju_top": 249.0,
+    "value_axis_top": 41.0,
+    "plot_top": 61.1
+   },
+   "shot_reversed": {
+    "file": "mid-15-trap-bar-reversed.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      1,
+      78,
+      47,
+      405
+     ],
+     [
+      39,
+      51,
+      681,
+      86
+     ]
+    ]
+   },
+   "crosses_max": {
+    "value_axis_top": 285.0,
+    "plot_bottom": 284.5
+   },
+   "shot_fixed": {
+    "file": "mid-15-trap-bar-fixed.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      1,
+      59,
+      47,
+      386
+     ],
+     [
+      39,
+      379,
+      681,
+      414
+     ]
+    ]
+   }
+  },
+  "q44_primary": {
+   "why": "달성률 계열을 추가만 하고 종류 · 축을 안 바꿈(기본 축 막대)",
+   "chart": {
+    "type": 51,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "4분기",
+      "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       410.0,
+       251.0,
+       188.0,
+       142.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "달성률",
+      "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       1.0392857142857144,
+       0.9944444444444445,
+       0.9642857142857143,
+       1.001923076923077
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     478.8,
+     232.2
+    ]
+   },
+   "rate_points": [
+    [
+     114.4,
+     278.9,
+     132.8,
+     279.4
+    ],
+    [
+     234.1,
+     278.9,
+     252.5,
+     279.4
+    ],
+    [
+     353.8,
+     279.0,
+     372.2,
+     279.4
+    ],
+    [
+     473.5,
+     278.9,
+     492.0,
+     279.4
+    ]
+   ],
+   "shot": {
+    "file": "mid-15-trap-rate-primary.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      147,
+      368,
+      668,
+      383
+     ]
+    ]
+   }
+  },
+  "q44_line_primary": {
+   "why": "달성률을 꺾은선으로만 바꾸고 보조 축은 안 함",
+   "chart": {
+    "type": -4111,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "4분기",
+      "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       410.0,
+       251.0,
+       188.0,
+       142.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "달성률",
+      "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       1.0392857142857144,
+       0.9944444444444445,
+       0.9642857142857143,
+       1.001923076923077
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     465.8,
+     232.2
+    ]
+   },
+   "rate_points": [
+    [
+     85.2,
+     278.9,
+     85.2,
+     278.9
+    ],
+    [
+     201.6,
+     278.9,
+     201.6,
+     278.9
+    ],
+    [
+     318.1,
+     279.0,
+     318.1,
+     279.0
+    ],
+    [
+     434.5,
+     278.9,
+     434.5,
+     278.9
+    ]
+   ],
+   "shot": {
+    "file": "mid-15-trap-rate-line-primary.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      108,
+      368,
+      591,
+      382
+     ]
+    ]
+   }
+  },
+  "q44_whole": {
+   "why": "달성률 계열이 아니라 차트 전체 종류를 '표식이 있는 꺾은선형'으로 바꿈",
+   "chart": {
+    "type": 65,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "4분기",
+      "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       410.0,
+       251.0,
+       188.0,
+       142.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "달성률",
+      "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+      "type": 65,
+      "axis": 1,
+      "values": [
+       1.0392857142857144,
+       0.9944444444444445,
+       0.9642857142857143,
+       1.001923076923077
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     465.8,
+     232.2
+    ]
+   },
+   "shot": {
+    "file": "mid-15-trap-whole-type.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      36,
+      64,
+      663,
+      376
+     ]
+    ]
+   }
+  },
+  "q44_max400": {
+   "why": "최대값을 데이터(서울 4분기 410)보다 작은 400 으로",
+   "chart": {
+    "type": -4111,
+    "plot_by": 2,
+    "visible_only": true,
+    "title": "지점별 분기 매출과 달성률",
+    "legend": -4107,
+    "series": [
+     {
+      "name": "1분기",
+      "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       210.0,
+       150.0,
+       120.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "2분기",
+      "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       345.0,
+       198.0,
+       172.0,
+       131.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "3분기",
+      "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       380.0,
+       236.0,
+       165.0,
+       128.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "4분기",
+      "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       410.0,
+       251.0,
+       188.0,
+       142.0
+      ],
+      "labels": true,
+      "label_text": [
+       "410",
+       "251",
+       "188",
+       "142"
+      ]
+     },
+     {
+      "name": "달성률",
+      "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+      "type": 65,
+      "axis": 2,
+      "values": [
+       1.0392857142857144,
+       0.9944444444444445,
+       0.9642857142857143,
+       1.001923076923077
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "서울",
+     "부산",
+     "대구",
+     "광주"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 400.0,
+     "major": 100.0,
+     "min_auto": false,
+     "max_auto": false,
+     "format": "#,##0"
+    },
+    "axis2": {
+     "min": 0.9200000000000002,
+     "max": 1.0600000000000003,
+     "major": 0.020000000000000004,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "0.0%"
+    },
+    "plot_inside": [
+     26.9,
+     47.2,
+     496.6,
+     208.1
+    ]
+   },
+   "seoul_q4": {
+    "value": 410.0,
+    "point": [
+     111.6,
+     42.0,
+     134.2,
+     255.4
+    ],
+    "plot_top": 47.2,
+    "label": "410"
+   },
+   "shot": {
+    "file": "mid-15-trap-max400.png",
+    "export_ok": true,
+    "size": [
+     765,
+     418
+    ],
+    "boxes": [
+     [
+      143,
+      50,
+      187,
+      350
+     ],
+     [
+      1,
+      59,
+      40,
+      347
+     ]
+    ]
+   }
+  },
+  "q44_rate_auto": {
+   "why": "보조 축을 자동으로 두면 범위가 어떻게 잡히나",
+   "axis2": {
+    "min": 0.9200000000000002,
+    "max": 1.0600000000000003,
+    "major": 0.020000000000000004,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "0.0%"
+   }
+  },
+  "q45_hidden": {
+   "why": "숨긴 행 표시를 안 함(①~③만)",
+   "chart": {
+    "type": 52,
+    "plot_by": 1,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "서울",
+      "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+      "type": 52,
+      "axis": 1,
+      "values": [
+       345.0,
+       380.0,
+       410.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "부산",
+      "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+      "type": 52,
+      "axis": 1,
+      "values": [
+       198.0,
+       236.0,
+       251.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "대구",
+      "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+      "type": 52,
+      "axis": 1,
+      "values": [
+       172.0,
+       165.0,
+       188.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "2분기",
+     "3분기",
+     "4분기"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 900.0,
+     "major": 100.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     488.8,
+     215.7
+    ]
+   },
+   "shot": {
+    "file": "mid-15-trap-hidden.png",
+    "export_ok": true,
+    "size": [
+     765,
+     396
+    ],
+    "boxes": [
+     [
+      704,
+      181,
+      762,
+      262
+     ]
+    ]
+   }
+  },
+  "q45_switch_first": {
+   "why": "1분기 계열을 지우기 전에 행/열 전환부터",
+   "after_switch": {
+    "type": 51,
+    "plot_by": 1,
+    "visible_only": true,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "서울",
+      "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$3:$E$3,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       345.0,
+       380.0,
+       410.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "부산",
+      "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$4:$E$4,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       210.0,
+       198.0,
+       236.0,
+       251.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "대구",
+      "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$5:$E$5,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       150.0,
+       172.0,
+       165.0,
+       188.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "1분기",
+     "2분기",
+     "3분기",
+     "4분기"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     47.2,
+     488.8,
+     215.7
+    ]
+   },
+   "series_named_1q": false
+  },
+  "q45_default": {
+   "why": "지점 4 × 분기 4(같은 수)인 A2:E6 으로 그냥 만들면 계열을 어느 쪽으로 잡나(6행 숨김 그대로)",
+   "auto": {
+    "type": 51,
+    "plot_by": 1,
+    "visible_only": true,
+    "title": null,
+    "legend": -4152,
+    "series": [
+     {
+      "name": "서울",
+      "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$3:$E$3,1)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       320.0,
+       345.0,
+       380.0,
+       410.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "부산",
+      "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$4:$E$4,2)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       210.0,
+       198.0,
+       236.0,
+       251.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "대구",
+      "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$B$2:$E$2,'차트작업-45'!$B$5:$E$5,3)",
+      "type": 51,
+      "axis": 1,
+      "values": [
+       150.0,
+       172.0,
+       165.0,
+       188.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "1분기",
+     "2분기",
+     "3분기",
+     "4분기"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 450.0,
+     "major": 50.0,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "#,##0"
+    },
+    "axis2": null,
+    "plot_inside": [
+     26.9,
+     7.1,
+     488.8,
+     255.8
+    ]
+   }
+  },
+  "q45_100": {
+   "why": "누적 대신 '100% 기준 누적 세로 막대형'",
+   "chart": {
+    "type": 53,
+    "plot_by": 1,
+    "visible_only": false,
+    "title": "지점별 분기 매출",
+    "legend": -4152,
+    "series": [
+     {
+      "name": "서울",
+      "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+      "type": 53,
+      "axis": 1,
+      "values": [
+       345.0,
+       380.0,
+       410.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "부산",
+      "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+      "type": 53,
+      "axis": 1,
+      "values": [
+       198.0,
+       236.0,
+       251.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "대구",
+      "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+      "type": 53,
+      "axis": 1,
+      "values": [
+       172.0,
+       165.0,
+       188.0
+      ],
+      "labels": false
+     },
+     {
+      "name": "광주",
+      "formula": "=SERIES('차트작업-45'!$A$6,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$6:$E$6,4)",
+      "type": 53,
+      "axis": 1,
+      "values": [
+       131.0,
+       128.0,
+       142.0
+      ],
+      "labels": false
+     }
+    ],
+    "categories": [
+     "2분기",
+     "3분기",
+     "4분기"
+    ],
+    "axis1": {
+     "min": 0.0,
+     "max": 1.0,
+     "major": 0.1,
+     "min_auto": true,
+     "max_auto": true,
+     "format": "0%"
+    },
+    "axis2": null,
+    "plot_inside": [
+     34.5,
+     47.2,
+     481.2,
+     215.7
+    ]
+   },
+   "shot": {
+    "file": "mid-15-trap-stack100.png",
+    "export_ok": true,
+    "size": [
+     765,
+     396
+    ],
+    "boxes": [
+     [
+      1,
+      59,
+      51,
+      358
+     ]
+    ]
+   }
+  }
+ },
+ "shots": {
+  "q44_before": {
+   "file": "mid-15-q44-before.png",
+   "export_ok": true,
+   "size": [
+    765,
+    418
+   ],
+   "boxes": []
+  },
+  "q45_before": {
+   "file": "mid-15-q45-before.png",
+   "export_ok": true,
+   "size": [
+    765,
+    396
+   ],
+   "boxes": [
+    [
+     32,
+     350,
+     691,
+     391
+    ]
+   ]
+  },
+  "q43_result": {
+   "file": "mid-15-q43-result.png",
+   "export_ok": true,
+   "size": [
+    765,
+    418
+   ],
+   "boxes": [
+    [
+     283,
+     1,
+     478,
+     53
+    ],
+    [
+     698,
+     192,
+     762,
+     273
+    ]
+   ]
+  },
+  "q44_result": {
+   "file": "mid-15-q44-result.png",
+   "export_ok": true,
+   "size": [
+    765,
+    418
+   ],
+   "boxes": [
+    [
+     113,
+     98,
+     627,
+     262
+    ],
+    [
+     701,
+     59,
+     763,
+     347
+    ]
+   ]
+  },
+  "q45_result": {
+   "file": "mid-15-q45-result.png",
+   "export_ok": true,
+   "size": [
+    765,
+    396
+   ],
+   "boxes": [
+    [
+     43,
+     350,
+     698,
+     391
+    ],
+    [
+     704,
+     169,
+     762,
+     274
+    ]
+   ]
+  }
+ },
+ "excel": {
+  "version": "16.0",
+  "build": 20625.0
+ },
+ "front_before": false,
+ "practice": {
+  "q44_before": {
+   "type": 51,
+   "plot_by": 2,
+   "visible_only": true,
+   "title": "지점별 분기 매출",
+   "legend": -4152,
+   "series": [
+    {
+     "name": "1분기",
+     "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      320.0,
+      210.0,
+      150.0,
+      120.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "2분기",
+     "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      345.0,
+      198.0,
+      172.0,
+      131.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "3분기",
+     "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      380.0,
+      236.0,
+      165.0,
+      128.0
+     ],
+     "labels": false
+    }
+   ],
+   "categories": [
+    "서울",
+    "부산",
+    "대구",
+    "광주"
+   ],
+   "axis1": {
+    "min": 0.0,
+    "max": 400.0,
+    "major": 50.0,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "#,##0"
+   },
+   "axis2": null,
+   "plot_inside": [
+    26.9,
+    47.2,
+    483.8,
+    232.2
+   ]
+  },
+  "q45_before": {
+   "type": 51,
+   "plot_by": 2,
+   "visible_only": true,
+   "title": "지점별 분기 매출",
+   "legend": -4152,
+   "series": [
+    {
+     "name": "1분기",
+     "formula": "=SERIES('차트작업-45'!$B$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$B$3:$B$6,1)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      320.0,
+      210.0,
+      150.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "2분기",
+     "formula": "=SERIES('차트작업-45'!$C$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$C$3:$C$6,2)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      345.0,
+      198.0,
+      172.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "3분기",
+     "formula": "=SERIES('차트작업-45'!$D$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$D$3:$D$6,3)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      380.0,
+      236.0,
+      165.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "4분기",
+     "formula": "=SERIES('차트작업-45'!$E$2,'차트작업-45'!$A$3:$A$6,'차트작업-45'!$E$3:$E$6,4)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      410.0,
+      251.0,
+      188.0
+     ],
+     "labels": false
+    }
+   ],
+   "categories": [
+    "서울",
+    "부산",
+    "대구"
+   ],
+   "axis1": {
+    "min": 0.0,
+    "max": 450.0,
+    "major": 50.0,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "#,##0"
+   },
+   "axis2": null,
+   "plot_inside": [
+    26.9,
+    47.2,
+    483.8,
+    215.7
+   ]
+  }
+ },
+ "package": {
+  "실습.xlsx": {
+   "dc:creator": "CODINGNOW",
+   "cp:lastModifiedBy": "CODINGNOW",
+   "charts": [
+    "xl/charts/chart1.xml",
+    "xl/charts/chart2.xml"
+   ]
+  },
+  "정답.xlsx": {
+   "dc:creator": "CODINGNOW",
+   "cp:lastModifiedBy": "CODINGNOW",
+   "charts": [
+    "xl/charts/chart1.xml",
+    "xl/charts/chart2.xml",
+    "xl/charts/chart3.xml"
+   ]
+  }
+ },
+ "reopened": {
+  "q43": {
+   "type": 51,
+   "plot_by": 2,
+   "visible_only": true,
+   "title": "지점별 분기 매출",
+   "legend": -4152,
+   "series": [
+    {
+     "name": "1분기",
+     "formula": "=SERIES('차트작업-43'!$B$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$B$3:$B$6,1)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      320.0,
+      210.0,
+      150.0,
+      120.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "2분기",
+     "formula": "=SERIES('차트작업-43'!$C$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$C$3:$C$6,2)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      345.0,
+      198.0,
+      172.0,
+      131.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "3분기",
+     "formula": "=SERIES('차트작업-43'!$D$2,'차트작업-43'!$A$3:$A$6,'차트작업-43'!$D$3:$D$6,3)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      380.0,
+      236.0,
+      165.0,
+      128.0
+     ],
+     "labels": false
+    }
+   ],
+   "categories": [
+    "서울",
+    "부산",
+    "대구",
+    "광주"
+   ],
+   "axis1": {
+    "min": 0.0,
+    "max": 400.0,
+    "major": 50.0,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "#,##0"
+   },
+   "axis2": null,
+   "plot_inside": [
+    26.9,
+    47.2,
+    483.8,
+    232.2
+   ]
+  },
+  "q44": {
+   "type": -4111,
+   "plot_by": 2,
+   "visible_only": true,
+   "title": "지점별 분기 매출과 달성률",
+   "legend": -4107,
+   "series": [
+    {
+     "name": "1분기",
+     "formula": "=SERIES('차트작업-44'!$B$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$B$3:$B$6,1)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      320.0,
+      210.0,
+      150.0,
+      120.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "2분기",
+     "formula": "=SERIES('차트작업-44'!$C$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$C$3:$C$6,2)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      345.0,
+      198.0,
+      172.0,
+      131.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "3분기",
+     "formula": "=SERIES('차트작업-44'!$D$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$D$3:$D$6,3)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      380.0,
+      236.0,
+      165.0,
+      128.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "4분기",
+     "formula": "=SERIES('차트작업-44'!$E$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$E$3:$E$6,4)",
+     "type": 51,
+     "axis": 1,
+     "values": [
+      410.0,
+      251.0,
+      188.0,
+      142.0
+     ],
+     "labels": true,
+     "label_text": [
+      "410",
+      "251",
+      "188",
+      "142"
+     ]
+    },
+    {
+     "name": "달성률",
+     "formula": "=SERIES('차트작업-44'!$G$2,'차트작업-44'!$A$3:$A$6,'차트작업-44'!$G$3:$G$6,5)",
+     "type": 65,
+     "axis": 2,
+     "values": [
+      1.0392857142857144,
+      0.9944444444444445,
+      0.9642857142857143,
+      1.001923076923077
+     ],
+     "labels": false
+    }
+   ],
+   "categories": [
+    "서울",
+    "부산",
+    "대구",
+    "광주"
+   ],
+   "axis1": {
+    "min": 0.0,
+    "max": 450.0,
+    "major": 150.0,
+    "min_auto": false,
+    "max_auto": false,
+    "format": "#,##0"
+   },
+   "axis2": {
+    "min": 0.9200000000000002,
+    "max": 1.0600000000000003,
+    "major": 0.020000000000000004,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "0.0%"
+   },
+   "plot_inside": [
+    26.9,
+    47.2,
+    496.6,
+    208.1
+   ]
+  },
+  "q45": {
+   "type": 52,
+   "plot_by": 1,
+   "visible_only": false,
+   "title": "지점별 분기 매출",
+   "legend": -4152,
+   "series": [
+    {
+     "name": "서울",
+     "formula": "=SERIES('차트작업-45'!$A$3,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$3:$E$3,1)",
+     "type": 52,
+     "axis": 1,
+     "values": [
+      345.0,
+      380.0,
+      410.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "부산",
+     "formula": "=SERIES('차트작업-45'!$A$4,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$4:$E$4,2)",
+     "type": 52,
+     "axis": 1,
+     "values": [
+      198.0,
+      236.0,
+      251.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "대구",
+     "formula": "=SERIES('차트작업-45'!$A$5,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$5:$E$5,3)",
+     "type": 52,
+     "axis": 1,
+     "values": [
+      172.0,
+      165.0,
+      188.0
+     ],
+     "labels": false
+    },
+    {
+     "name": "광주",
+     "formula": "=SERIES('차트작업-45'!$A$6,'차트작업-45'!$C$2:$E$2,'차트작업-45'!$C$6:$E$6,4)",
+     "type": 52,
+     "axis": 1,
+     "values": [
+      131.0,
+      128.0,
+      142.0
+     ],
+     "labels": false
+    }
+   ],
+   "categories": [
+    "2분기",
+    "3분기",
+    "4분기"
+   ],
+   "axis1": {
+    "min": 0.0,
+    "max": 1200.0,
+    "major": 200.0,
+    "min_auto": true,
+    "max_auto": true,
+    "format": "#,##0"
+   },
+   "axis2": null,
+   "plot_inside": [
+    34.6,
+    47.2,
+    481.1,
+    215.7
+   ]
+  }
+ },
+ "front_after": false
+}
